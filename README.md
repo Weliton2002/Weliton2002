@@ -37,10 +37,29 @@ Busco constantemente aprimorar meus conhecimentos e desenvolver novas habilidade
 
 ### 🎓 Formação e cursos
 
-- Formação: Análise e Desenvolvimento de Sistema
-- Instituição: UNIGRAN
-- Situação: Em andamento
-
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="(https://share.google/Yf0ZLkWRzA1ms9imI)" width="100" alt="Logo da Universidade 1">
+      <br>
+      <strong>Universidade 1</strong>
+      <br>
+      Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistema
+      <br>
+      <strong>📚 Em andamento</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://www.instagram.com/anhanguera.dourados/" width="100" alt="Logo da Universidade 2">
+      <br>
+      <strong>Universidade 2</strong>
+      <br>
+      Redes de Computadores
+      <br>
+      <strong>📚 Em andamento</strong>
+    </td>
+  </tr>
+</table>
+  
 ---
 
 ### 📫 Contato
