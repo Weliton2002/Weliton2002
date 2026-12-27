@@ -40,22 +40,24 @@ Busco constantemente aprimorar meus conhecimentos e desenvolver novas habilidade
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="(https://share.google/Yf0ZLkWRzA1ms9imI)" width="100" alt="Logo da Universidade 1">
+      <img src="./ativos/universidade1.png" width="100" alt="Logo da Universidade 1">
       <br>
       <strong>Universidade 1</strong>
       <br>
-      Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistema
+      Análise e Desenvolvimento de Sistema
       <br>
       <strong>📚 Em andamento</strong>
+      <strong>⏳ Duração: 2 anos</strong>
     </td>
     <td align="center" width="50%">
-      <img src="https://www.instagram.com/anhanguera.dourados/" width="100" alt="Logo da Universidade 2">
+      <img src="./ativos/universidade2.png" width="100" alt="Logo da Universidade 2">
       <br>
       <strong>Universidade 2</strong>
       <br>
       Redes de Computadores
       <br>
       <strong>📚 Em andamento</strong>
+      <strong>⏳ Duração: 2 anos</strong>
     </td>
   </tr>
 </table>
